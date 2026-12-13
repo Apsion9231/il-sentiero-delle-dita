@@ -1,0 +1,51 @@
+{
+ "versione": "1.0",
+ "nota": "Layout italiano. Quando stessa_mano e True, mignolo e pollice della destra agiscono insieme: e scomodo ma e la diteggiatura corretta e va mostrata cosi.",
+ "combinazioni": [
+  {
+   "carattere": "@",
+   "lezione": 55,
+   "tasto": "o_grave",
+   "dito_carattere": "mignolo_dx",
+   "modificatore": "altgr",
+   "dito_modificatore": "pollice_dx",
+   "stessa_mano": true
+  },
+  {
+   "carattere": "#",
+   "lezione": 56,
+   "tasto": "a_grave",
+   "dito_carattere": "mignolo_dx",
+   "modificatore": "altgr",
+   "dito_modificatore": "pollice_dx",
+   "stessa_mano": true
+  },
+  {
+   "carattere": "[",
+   "lezione": 61,
+   "tasto": "e_grave",
+   "dito_carattere": "mignolo_dx",
+   "modificatore": "altgr",
+   "dito_modificatore": "pollice_dx",
+   "stessa_mano": true
+  },
+  {
+   "carattere": "]",
+   "lezione": 61,
+   "tasto": "piu",
+   "dito_carattere": "mignolo_dx",
+   "modificatore": "altgr",
+   "dito_modificatore": "pollice_dx",
+   "stessa_mano": true
+  },
+  {
+   "carattere": "€",
+   "lezione": 62,
+   "tasto": "lett_e",
+   "dito_carattere": "medio_sx",
+   "modificatore": "altgr",
+   "dito_modificatore": "pollice_dx",
+   "stessa_mano": false
+  }
+ ]
+}

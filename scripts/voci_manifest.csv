@@ -1,0 +1,859 @@
+esercizi;Esercizi
+record_giochi;Record giochi
+tasti;Tasti
+frasi;Parole e frasi
+gioco;Gioco
+istruzioni;Istruzioni
+maiuscolo_destro;Maiuscolo destro
+maiuscolo_sinistro;Maiuscolo sinistro
+nuovo_profilo;Nuovo profilo
+chi_si_allena_oggi;Chi si allena oggi?
+elimina_profili;Elimina profili
+si;Sì
+no;No
+impostazioni;Impostazioni
+sonoro;Sonoro
+voce_testi_attivata;Riproduzione vocale testi attivata
+voce_testi_disattivata;Riproduzione vocale testi disattivata
+schermo;Schermo
+schermo_intero;Schermo intero
+finestra;Finestra
+giochi;Giochi
+gioco_acceso;Acceso
+gioco_spento;Spento
+prosegui;Prosegui
+indietro;Indietro
+avanti;Avanti
+scegli_il_gioco;Scegli il gioco
+cambia_frase;Cambia frase
+ripeti_frase;Ripeti frase
+lezione;Lezione
+il_sentiero_delle_dita;Il sentiero delle dita
+come_ti_chiami;Come ti chiami?
+scegli_avatar;Scegli il tuo personaggio
+benvenuto;Benvenuto!
+ottimo_lavoro;Ottimo lavoro!
+nuovo_record;Nuovo record!
+riprovaci;Riprovaci!
+frase_completata;Frase completata!
+vuoi_uscire;Vuoi uscire? Premi ancora Esc per uscire, un altro tasto per continuare.
+bloccato;Bloccato
+ancora_esercizio;Ancora un po' di esercizio e si sblocca
+sbloccato_frasi;Hai sbloccato parole e frasi!
+sbloccato_gioco;Hai sbloccato i giochi!
+lento;Lento
+medio;Medio
+veloce;Veloce
+rosso_su_nero;Rosso su nero
+giallo_su_nero;Giallo su nero
+bianco_su_nero;Bianco su nero
+nero_su_bianco;Nero su bianco
+bianco_su_blu;Bianco su blu
+monocromatica_giallo_su_nero;Monocromatica giallo su nero
+colori;Colori
+carattere;Carattere
+tastiera;Tastiera
+font_arial;Arial
+font_luciole;Luciole
+font_dejavu;DejaVu Sans
+tastiera_iso;Tastiera ISO
+tastiera_mista;Tastiera mista
+tastiera_ansi;Tastiera ANSI italiana
+marmotta;Marmotta
+stambecco;Stambecco
+aquila;Aquila
+orso;Orso
+lupo;Lupo
+cervo;Cervo
+mignolo_sinistro;Mignolo sinistro
+anulare_sinistro;Anulare sinistro
+medio_sinistro;Medio sinistro
+indice_sinistro;Indice sinistro
+pollice;Pollice
+indice_destro;Indice destro
+medio_destro;Medio destro
+anulare_destro;Anulare destro
+mignolo_destro;Mignolo destro
+tasto_invio;Invio
+tasto_altgr;Alt Gr
+let_a;a
+let_b;b
+let_c;c
+let_d;d
+let_e;e
+let_f;f
+let_g;g
+let_h;h
+let_i;i
+let_j;j
+let_k;k
+let_l;l
+let_m;m
+let_n;n
+let_o;o
+let_p;p
+let_q;q
+let_r;r
+let_s;s
+let_t;t
+let_u;u
+let_v;v
+let_w;w
+let_x;x
+let_y;y
+let_z;z
+let_0;0
+let_1;1
+let_2;2
+let_3;3
+let_4;4
+let_5;5
+let_6;6
+let_7;7
+let_8;8
+let_9;9
+let_a_grave;a accentata
+let_e_grave;e accentata
+let_e_acuto;e accentata acuta
+let_i_grave;i accentata
+let_o_grave;o accentata
+let_u_grave;u accentata
+let_apostrofo;Apostrofo
+let_virgola;Virgola
+let_punto;Punto
+let_trattino;Trattino
+let_piu;Più
+let_esclamativo;Punto esclamativo
+let_interrogativo;Punto interrogativo
+let_virgolette;Virgolette
+let_parentesi_aperta;Parentesi aperta
+let_parentesi_chiusa;Parentesi chiusa
+let_punto_e_virgola;Punto e virgola
+let_due_punti;Due punti
+let_asterisco;Asterisco
+let_uguale;Uguale
+let_minore;Minore
+let_maggiore;Maggiore
+let_barra;Barra
+let_dollaro;Dollaro
+let_percento;Percento
+let_chiocciola;Chiocciola
+spazio;Spazio
+maiuscola;maiuscola
+num_1;1
+num_2;2
+num_3;3
+num_4;4
+num_5;5
+num_6;6
+num_7;7
+num_8;8
+num_9;9
+num_10;10
+num_11;11
+num_12;12
+num_13;13
+num_14;14
+num_15;15
+gioco_marmotte;Marmotte in montagna
+gioco_orso;Il pranzo dell'orso
+gioco_lupo;Le tracce del lupo
+gioco_aquila;Il nido dell'aquila
+gioco_pesca;Il salto del salmone
+gioco_pastore;Il maglione del pastore
+gioco_luna;L'ululato del lupo
+gioco_elena;Pulisci il bosco
+gioco_parete;Il piccolo arrampicatore
+gioco_silvia;Lo zaino della guida
+resta_un_gioco;Deve restare almeno un gioco
+dita_fila_base;Appoggia gli indici sulla effe e sulla gei: hanno un trattino in rilievo, lo senti con il dito. Le altre dita stanno accanto, una per tasto.
+dita_pollici;I pollici riposano sulla BARRA SPAZIATRICE. Da qui le dita partono, e qui tornano.
+marmotte_pronti;Digita la lettera che vedi sopra la marmotta. Per cominciare premi la BARRA SPAZIATRICE.
+orso_pronti;Digita la lettera che vedi sopra la mela, prima che cada a terra. Per cominciare premi la BARRA SPAZIATRICE.
+lupo_pronti;Digita la lettera che vedi sopra le impronte, prima che la neve le copra. Per cominciare premi la BARRA SPAZIATRICE.
+aquila_pronti;Digita la lettera che appare sopra il pulcino. Digita BARRA SPAZIATRICE per cominciare.
+pesca_pronti;Digita la lettera che appare sopra il salmone. Digita BARRA SPAZIATRICE per cominciare.
+pastore_pronti;Digita la lettera che appare sopra la pecora. Digita BARRA SPAZIATRICE per cominciare.
+parete_pronti;Premi le lettere che vedi sulla parete, ma attenzione: se sbagli scendi di un livello. Premi BARRA SPAZIATRICE per cominciare.
+luna_pronti;Aiuta il lupo a comunicare con il suo branco, premi BARRA SPAZIATRICE per cominciare
+elena_pronti;Aiuta Elena l'ecologista a ripulire il bosco. Per cominciare premi la BARRA SPAZIATRICE.
+elena_tappa;Ottimo lavoro! Fallo anche tu a casa.
+elena_sfida;Vuoi aiutare ancora Elena a velocita' maggiore? Premi la BARRA SPAZIATRICE.
+pastore_intro;Ho bisogno di un bel maglione per scaldarmi per l'inverno. Tosiamo le pecore!
+pastore_maglione;Adesso con questo maglione va meglio!
+pastore_sfida;Vuoi sfidare il pastore a una velocità maggiore? Digita BARRA SPAZIATRICE. Altrimenti premi Esc.
+parete_intro_1;Ciao! Cosa ci fai ai piedi della parete?
+parete_intro_2;Sono qui perché voglio diventare un arrampicatore!
+parete_intro_3;Che bello! Io ti aspetto lassù: raggiungimi in cima a questa parete!
+parete_vetta_1;Bravissimo, ce l'hai fatta! Adesso prova a rifarlo a una velocità maggiore.
+parete_vetta_2;Evviva! Sono un vero arrampicatore!
+parete_sfida;Se vuoi continuare a velocità maggiore premi BARRA SPAZIATRICE. Altrimenti premi Esc.
+silvia_seguimi;Hai voglia di fare una passeggiata in montagna con me?
+silvia_minestrone;Ottimo lavoro! Ti sei meritato un bel piatto di minestrone!
+silvia_invito;Per cominciare premi la BARRA SPAZIATRICE.
+silvia_pronti;Digita le parole che escono dallo zaino della guida prima che tocchino terra. Per cominciare premi la BARRA SPAZIATRICE.
+silvia_riparti;Vuoi seguire la guida a una velocità maggiore? Premi la BARRA SPAZIATRICE.
+par_ala;ala
+par_sala;sala
+par_falda;falda
+par_salsa;salsa
+par_amo;amo
+par_dadi;dadi
+par_dado;dado
+par_fame;fame
+par_fila;fila
+par_fili;fili
+par_filo;filo
+par_idea;idea
+par_lima;lima
+par_mais;mais
+par_mela;mela
+par_mele;mele
+par_mese;mese
+par_mesi;mesi
+par_moda;moda
+par_olio;olio
+par_osso;osso
+par_sale;sale
+par_sole;sole
+par_dalia;dalia
+par_folla;folla
+par_mamma;mamma
+par_miele;miele
+par_sassi;sassi
+par_sasso;sasso
+par_sedia;sedia
+par_soldi;soldi
+par_somma;somma
+par_aghi;aghi
+par_alga;alga
+par_aula;aula
+par_gara;gara
+par_gelo;gelo
+par_giro;giro
+par_gola;gola
+par_gufo;gufo
+par_lago;lago
+par_mago;mago
+par_mare;mare
+par_rami;rami
+par_sera;sera
+par_sugo;sugo
+par_aglio;aglio
+par_fiore;fiore
+par_laghi;laghi
+par_via;via
+par_auto;auto
+par_buca;buca
+par_casa;casa
+par_erba;erba
+par_vaso;vaso
+par_vite;vite
+par_voce;voce
+par_amici;amici
+par_barca;barca
+par_bosco;bosco
+par_burro;burro
+par_cacao;cacao
+par_cervo;cervo
+par_circo;circo
+par_costa;costa
+par_dolce;dolce
+par_fuoco;fuoco
+par_gatto;gatto
+par_latte;latte
+par_letto;letto
+par_libro;libro
+par_mucca;mucca
+par_scale;scale
+par_terra;terra
+par_testa;testa
+par_tetto;tetto
+par_tigre;tigre
+par_torta;torta
+par_valle;valle
+par_vasca;vasca
+par_verde;verde
+par_vetro;vetro
+par_vetta;vetta
+par_viola;viola
+par_zio;zio
+par_lupi;lupi
+par_pere;pere
+par_pila;pila
+par_topi;topi
+par_acqua;acqua
+par_campo;campo
+par_coppa;coppa
+par_gente;gente
+par_legno;legno
+par_nonna;nonna
+par_palla;palla
+par_parco;parco
+par_passo;passo
+par_pesce;pesce
+par_piede;piede
+par_pizza;pizza
+par_pollo;pollo
+par_ponte;ponte
+par_porta;porta
+par_posto;posto
+par_prato;prato
+par_talpa;talpa
+par_tazza;tazza
+par_giu;giù
+par_como;comò
+par_falo;falò
+par_menu;menù
+par_meta;metà
+par_oblo;oblò
+par_papa;papà
+par_bambu;bambù
+par_bigne;bignè
+par_caffe;caffè
+par_lassu;lassù
+par_palto;paltò
+par_zoe;Zoe
+par_roma;Roma
+par_sara;Sara
+par_zeno;Zeno
+par_bella;Bella
+par_bravo;Bravo
+par_buona;Buona
+par_carlo;Carlo
+par_dario;Dario
+par_elena;Elena
+par_ugo;Ugo
+par_pisa;Pisa
+par_polo;Polo
+par_d_oro;d'oro
+par_india;India
+par_l_ago;l'ago
+par_l_ape;l'ape
+par_l_oca;l'oca
+par_l_uva;l'uva
+par_luigi;Luigi
+par_marco;Marco
+par_mario;Mario
+par_paola;Paola
+par_fax;fax
+par_jet;jet
+par_kim;Kim
+par_max;Max
+par_jazz;jazz
+par_kilt;kilt
+par_kiwi;kiwi
+par_taxi;taxi
+par_yeti;yeti
+par_yuri;Yuri
+par_jolly;jolly
+par_kayak;kayak
+par_koala;koala
+par_wanda;Wanda
+lezione_1;Lezione 1. Tasti nuovi: a, esse, di, effe, elle, spazio.
+frase_6c3c95f9;la sala
+frase_a70cc243;fa afa
+frase_aa804504;alla falda salda
+frase_5473b63a;da falda a sala
+frase_e632ece7;alla falda
+frase_3d175f06;dalla falda
+frase_85499afb;la sala dalla falda
+frase_6163790b;fa afa alla falda
+frase_adc29570;la sala alfa
+frase_428e6342;afa alla sala
+frase_9385747c;fa afa alla sala
+frase_356a8973;da sala a sala
+frase_a21c8e48;da falda a falda
+frase_f42cc784;salsa alla sala
+frase_1dbd14a5;salsa dalla sala
+frase_8c053d2d;la salsa alla sala
+frase_cb461c1c;salda la falda
+frase_ae12562f;sfalda la falda
+frase_712e9883;la falda salda
+frase_f79da41e;falla alla sala
+frase_11015e58;falla alla falda
+frase_8e97b41d;la falla alla falda
+frase_44cba35d;salda alla falda
+frase_5bab40de;dalla sala alla sala
+frase_28eda287;la falda alla sala
+frase_c2a4778a;la sala salda
+lezione_2;Lezione 2. Tasti nuovi: e, i, emme, o.
+frase_b72af947;il dado
+frase_c29ff42a;il limo
+frase_5ea1d294;il mese
+frase_e97ec53b;la fame
+frase_e782df88;la lima
+frase_603ae00c;la mela
+frase_d6d741f2;la moda
+frase_2032eb6f;la mole
+frase_42618ad5;le dame
+frase_eb4e85d8;il fosso
+frase_a5e19cfb;il miele
+frase_fc34ba78;la messa
+frase_9bec59a0;il salame
+frase_57f65f24;la fiamma
+frase_fcf2483c;mamma mia
+frase_829044b8;il modello
+frase_a923cff1;sale e sole
+frase_c2831320;la mia mamma
+frase_9649750d;mele e miele
+frase_0245c709;salame e mele
+frase_a4bd7c5f;il sole sale
+frase_494ca9b3;i sassi
+frase_0626f244;il masso
+frase_54d62456;la sella
+frase_0552dc97;il melo
+frase_f3bed4b3;la fila
+frase_edaf6bec;sale e olio
+frase_3e0c731e;il lido
+frase_f6f48e3b;massi e sassi
+frase_1e19683c;la mia idea
+frase_1f49d0d2;mille mele
+frase_d27c5371;le mele del melo
+frase_e27bdc6d;le isole
+lezione_3;Lezione 3. Tasti nuovi: gi, acca, u, erre.
+frase_2dc32ce9;il rifugio
+frase_58154286;la guida
+frase_636dd1dd;il gufo
+frase_1b39ad18;il ghiro
+frase_0d3bb000;gli orsi
+frase_0657b047;il lago gelido
+frase_6a7d7edd;i laghi
+frase_14ae63bb;la malga
+frase_370c13d2;il mulo
+frase_358e2e45;il gregge
+frase_ddb93a93;il faggio
+frase_afcc69e9;il gelo e il freddo
+frase_30cb1ae6;gufi e ghiri
+frase_431ec0c1;il fiume
+frase_acaa15a9;la rugiada
+frase_51d10948;la ghiaia
+frase_239936ad;sole e gelo
+frase_3e815087;la sera al rifugio
+frase_83fcc7cd;il gufo di sera
+frase_03a7bfa5;il ghiro dorme
+frase_aff6211d;la guida sale
+frase_9cd71ff9;salire al rifugio
+frase_562fa8f0;il freddo del lago
+frase_3f1a0e4f;i rami del faggio
+frase_e836b710;il mulo e la guida
+frase_00fb20ec;rami e foglie
+frase_72ff23c2;fragole al sole
+frase_111cda40;la gola del fiume
+frase_4190da54;il mago e il gufo
+frase_5ddc2a23;il giro del lago
+frase_e3b2bc6e;il gregge sale
+frase_41cedf2d;i fiori della malga
+frase_8231a852;aglio e olio
+frase_f83de348;la mamma al rifugio
+frase_3641cf57;gli orsi e il ghiro
+frase_66d10c49;il gelo sul lago
+frase_a71d96cc;la gara al lago
+frase_d5283df5;ghiaia e sassi
+frase_1ade8900;il riso al sugo
+frase_1c646ff3;il mare di sera
+lezione_4;Lezione 4. Tasti nuovi: ti, ci, vi, bi.
+frase_eedd34fa;il vaso
+frase_925e5d08;la vite
+frase_06dfc137;il cervo
+frase_fac866af;la borraccia
+frase_5dc77002;il vetro
+frase_b5ff179f;la baita
+frase_8054d260;la valle
+frase_645a475e;la vetta
+frase_7043d04f;verso il rifugio
+frase_1e54fa21;il camoscio
+frase_28c14610;vado a casa
+frase_f41a0feb;vedo la vetta
+frase_365ec522;il bosco
+frase_3af6c40e;lo stambecco
+frase_33d689bb;gli abeti
+frase_97c02d69;il larice
+frase_6fb9ac6d;la cascata
+frase_592dddd1;la cima
+frase_2521c052;la corda
+frase_4d6c8545;latte e burro
+frase_6981e8d4;mucca e vitello
+frase_964e9e12;il fuoco della baita
+frase_6951a28d;il cervo e la cerva
+frase_7f69046a;stelle sulla vetta
+frase_8ba07749;il ghiacciaio
+frase_4c00c0e2;la roccia e la corda
+frase_4a24f9df;formaggio di malga
+frase_bd6da291;il gatto sul tetto
+frase_0ac82922;la torta di mele
+frase_7b168143;il cielo blu
+frase_9a311253;la voce della guida
+frase_5bd2dfff;il ruscello
+lezione_5;Lezione 5. Tasti nuovi: q, zeta, pi, enne.
+frase_e64f2886;profugo di guerra
+frase_6ca175fb;un chiodo arrugginito
+frase_4d3d322e;quando saremo in quattro
+frase_0cad7d86;il sentiero
+frase_5440a573;le montagne
+frase_4ae363b9;lo zaino
+frase_e9236782;il ponte di legno
+frase_fc14a4e4;la pineta
+frase_9f320e1c;il prato verde
+frase_2b27c384;acqua di sorgente
+frase_d5e4a9cc;la nonna e il nonno
+frase_0ed0abb7;pane e formaggio
+frase_9c4a6c1b;latte nella tazza
+frase_80ca4e0d;la marmotta
+frase_1c6f8c58;pini e abeti
+frase_66668547;la neve
+frase_1973c83b;il pupazzo di neve
+frase_1dcd06bf;la zuppa calda
+frase_5f709888;gli scarponi
+frase_fc1b73dd;il capriolo
+frase_bcf85687;le aquile
+frase_1d679ac3;quattro passi
+frase_cb58d1e3;le nuvole
+frase_4a6672f9;arriva il temporale
+frase_46f4c6df;la piccozza
+frase_757ee60a;la funivia
+frase_5d9d356e;il panorama
+frase_b4d84a4a;la quota
+frase_0bcc8273;il picco
+frase_04332659;il pesce nel lago
+frase_a56c9e20;la porta della baita
+frase_d001aab7;la talpa nel prato
+frase_d2589ffa;una palla rossa
+frase_523aafe8;gelato al limone
+frase_44faa797;legna per il fuoco
+frase_9e0d0a59;lo zio e la zia
+frase_3e48c457;il ponte sul fiume
+frase_a515af7d;quanta neve
+frase_48bc6bbc;un passo alla volta
+frase_0841eba1;il parco naturale
+lezione_6;Lezione 6. Tasti nuovi: o accentata, a accentata, u accentata, e accentata, i accentata, invio.
+frase_802481de;erano più di venti
+frase_156493a9;più veloce
+frase_e7147a74;su e giù
+frase_de82e031;un caffè caldo
+frase_d1e862cd;la neve è bianca
+frase_1a99fa5b;il cielo è sereno
+frase_ba5891fc;la vetta è vicina
+frase_e4ad8c5d;il rifugio è aperto
+frase_2a791f63;il lago è gelato
+frase_cfe3af6a;papà e mamma
+frase_acf6c697;il comò
+frase_1f27af28;la salita è dura
+frase_efba4ed7;ancora più su
+frase_93861703;andò al rifugio
+frase_f1de2b69;arrivò la neve
+frase_013ae354;mangiò la torta
+frase_ab58d13c;la marmotta è qui
+frase_fe2555d3;lo zaino è pieno
+frase_fe086907;il bambù
+frase_e0da4752;il menù del rifugio
+frase_80416466;la metà del sentiero
+frase_892f4ab8;lassù in cima
+frase_dffbd38f;caffè e bignè
+frase_0ccd679d;guardò giù
+frase_490c3806;tornò a casa
+frase_e114b463;la gioia di papà
+frase_64e1b5bd;la bontà della torta
+frase_f5bc0654;è ora di partire
+frase_4936ed3d;là in fondo
+frase_f8595cdc;il gufo cantò
+frase_59ea28f3;il sole è caldo
+frase_3a7f1645;si svegliò presto
+frase_a5105f86;il falò in baita
+frase_b2d18bbb;la città
+frase_043c4660;un oblò sul lago
+frase_12f77ac8;il paltò di papà
+frase_7d70a1ab;il vento di lunedì
+frase_ced65821;salì fino al rifugio
+frase_97faa19d;così si sale piano
+frase_1d193e09;martedì in baita
+lezione_7;Lezione 7. Tasti nuovi: doppia vu, ics, gei, cappa, ipsilon.
+frase_f60c105b;il jazz mi piace
+frase_0040b539;un jet vola in alto
+frase_58d9c6e9;il jolly è una carta
+frase_9c4a8ccd;il koala dorme
+frase_06dd9e82;il kiwi è un frutto
+frase_4719dc96;un weekend in montagna
+frase_b2dbbb40;il water è in bagno
+frase_38135137;il fax è arrivato
+frase_ef70d387;lo yeti non esiste
+frase_2f4dee6a;il kilt scozzese
+frase_c234ccc1;un kiwi e uno yogurt
+frase_6309340c;un joystick nuovo
+frase_8cff3d31;il jolly vale doppio
+frase_1a336d56;il kayak sul lago
+frase_5c084135;il taxi è giallo
+frase_7578ffcf;lo yogurt è buono
+frase_85c9ba10;yogurt con miele
+frase_340492a8;lo yak sale in quota
+frase_32bade14;il kit da montagna
+frase_08b8bbe9;tre km di salita
+frase_7a951680;jeans e scarponi
+frase_ebb813a8;la jeep va al rifugio
+frase_2ab03c5e;in kayak sul fiume
+frase_f37edea4;il wurstel alla brace
+frase_cfab4298;il judo e il karate
+frase_a7014ba4;lo xilofono suona
+frase_7587b3de;un box per gli sci
+frase_6681586c;relax in baita
+frase_9eaddbf6;il ketchup sul panino
+frase_11339a28;le orme dello yeti
+lezione_8;Lezione 8. Tasti nuovi: maiuscolo destro, punto, virgola.
+frase_a6035c7d;Basta virgola riposiamo, punto
+frase_b1d267c5;Buona la merenda, punto
+frase_e3f5ddb4;Bella la montagna, punto
+frase_1c4621d5;Bravo virgola sei arrivato, punto
+frase_d09a611c;era virgola sembra virgola un artista, punto
+frase_1e4167c0;Ecco Carlo e Sara, punto
+frase_f80dbe2d;Dario e Giulia virgola via, punto
+frase_52f26231;Quando torna Zoe, punto
+frase_b71d50d5;Vado a Torino, punto
+frase_234b63d2;Ecco Beatrice e Dario, punto
+frase_5e7b6895;Riposa virgola poi si parte, punto
+frase_6408cfd5;Guarda la vetta virgola Zeno, punto
+frase_434509c4;Ti aspetto virgola Carlo, punto
+frase_6c59d4ba;Fra poco arriva Elena, punto
+frase_5951595d;Bene virgola si va a casa, punto
+frase_8d2c50db;Arriva la neve, punto
+frase_5e5a7020;Sali piano virgola Sara, punto
+frase_9f218786;Attenti al vento, punto
+frase_0bc429cd;Zaino in spalla, punto
+frase_4ac604c6;Vedo il lago virgola Zoe, punto
+frase_01d62d10;Tutti in cima, punto
+frase_060b5fbb;Ecco una marmotta, punto
+frase_c5bf8b4c;Calma virgola piano piano, punto
+frase_9e21f8f5;Fa freddo in vetta, punto
+frase_2e38216d;Sopra le nuvole, punto
+frase_40770c7c;Domani si parte, punto
+frase_751474cf;Ecco il sole virgola Carlo, punto
+frase_1987471c;Accendi il falò, punto
+frase_a8077f4e;Corri al rifugio, punto
+frase_a1f1543a;Scarponi e zaino, punto
+frase_c969ca96;Walter e Wanda, punto
+frase_42b1f903;Xilofono e violino, punto
+lezione_9;Lezione 9. Tasti nuovi: maiuscolo sinistro, punto e virgola, due punti, apostrofo, e accentata acuta.
+frase_2fe173e6;Ho fame, punto
+frase_aa01eec3;Guarda due punti è tardi, punto
+frase_63afa948;trentatré trentini
+frase_07081177;Ho perso il cappello, punto
+frase_17810c0f;Ho visto la marmotta, punto
+frase_622ec5cb;chi fa da sé fa per tre
+frase_13df51e1;Ho sete punto e virgola cerco dell'acqua, punto
+frase_9d4b6ccf;Il cielo è sereno punto e virgola si parte, punto
+frase_9fecc950;Hai ragione due punti la salita è dura, punto
+frase_5649d0f2;Ottimo lavoro virgola Luigi, punto
+frase_de3ae68f;Oggi è lunedì, punto
+frase_31762580;l'orso bruno
+frase_4dec8b65;l'aquila in volo
+frase_9ace16b4;Marco sale piano
+frase_1be067e2;Nina e la marmotta
+frase_1e60dbde;Paolo e il cane
+frase_b50106ad;Ugo è in cima
+frase_1b68592e;Martedì si parte
+frase_b70acb16;Pronti due punti si parte, punto
+frase_7695b9a3;Una stella in cielo
+frase_9a8dca3d;Nevica due punti che bello
+frase_be8119bc;l'acqua del lago
+frase_8f9dda83;l'erba del prato
+frase_61ef0aee;perché piove
+frase_b987fa31;Lì c'è la baita
+frase_aeee3813;Mercoledì in rifugio
+frase_8a59b5dd;un'aquila reale
+frase_f360abb0;Piove punto e virgola torna a casa
+frase_f9495ec1;Ieri ha nevicato
+frase_31c501ad;In valle c'è un lago
+frase_0f3a6fa3;Ecco l'alba
+frase_43c090d7;Mamma virgola c'è la neve, punto
+frase_df99603e;Uno virgola due virgola tre due punti via, punto
+frase_369103aa;né caldo né freddo
+frase_277e7142;Partì all'alba
+frase_4bbfccc5;Luna piena sul lago
+frase_ef4a750f;Jacopo suona il jazz, punto
+frase_2de57e9d;Kevin ha un kimono, punto
+frase_c667b0ae;Yuri va in montagna, punto
+lezione_10;Lezione 10. Tasti nuovi: punto esclamativo, punto interrogativo, parentesi aperta, parentesi chiusa, virgolette, trattino.
+frase_9ec8016e;Che bel panorama, punto esclamativo
+frase_7b242398;Evviva virgola la vetta, punto esclamativo
+frase_8de6c8e0;Oh punto esclamativo Una marmotta, punto esclamativo
+frase_ac6909ab;Come ti chiami, punto interrogativo
+frase_26fb1b5c;Quanti anni hai, punto interrogativo
+frase_64d19022;Dove sei andato, punto interrogativo
+frase_aab893d8;Perché non vieni, punto interrogativo
+frase_9182d63f;Chi è arrivato, punto interrogativo
+frase_afbe99fc;Che ore sono, punto interrogativo
+frase_40055707;Che sorpresa, punto esclamativo
+frase_11f280f1;Attento punto esclamativo Piove, punto
+frase_e821f26f;Aiuto punto esclamativo Che paura, punto esclamativo
+frase_e4fc8e6c;Bravo punto esclamativo Hai vinto, punto
+frase_b740e3f0;Ha detto virgolette vieni virgolette, punto
+frase_fec64c18;Rispondi virgolette sì virgolette o virgolette no virgolette, punto
+frase_12cc0765;Il gatto parentesi aperta nero parentesi chiusa dorme, punto
+frase_edb4806c;Vieni qui parentesi aperta subito parentesi chiusa, punto
+frase_7875a42a;Una foto parentesi aperta bella parentesi chiusa di Ugo, punto
+frase_b9e982f9;il treno Roma trattino Pisa
+frase_591f774f;una foto bianco trattino nero
+frase_e7ecbdd0;un fiore verde trattino azzurro
+frase_98fea838;Il gatto parentesi aperta mio parentesi chiusa mangia, punto
+frase_094af05c;Ma dove vai, punto interrogativo
+frase_8d06997c;Che bella giornata, punto esclamativo
+frase_bb28a5a6;Ecco il libro parentesi aperta nuovo parentesi chiusa, punto
+frase_2d11cc32;un cane parentesi aperta nero parentesi chiusa corre
+frase_79645b62;la gara Roma trattino Napoli
+frase_fd48c708;Ti va di venire, punto interrogativo
+frase_404e542b;Brr virgola che gelo, punto esclamativo
+frase_7b5a505c;Guarda parentesi aperta bene parentesi chiusa la foto
+lezione_11;Lezione 11. Tasti nuovi: 1, 2, 3, 4, 5.
+frase_63fef20c;La vetta è a 3 ore, punto
+frase_f6e3e2c1;Ho 2 scarponi, punto
+frase_b78a398a;4 marmotte nel prato
+frase_ba8fa0c0;5 aquile in volo
+frase_2845164e;a 1 ora dal rifugio
+frase_d8d7d9b1;Siamo in 4, punto
+frase_e8ca1b85;2 laghi e 1 ponte
+frase_378c976d;il sentiero 21
+frase_77013d29;12 pecore al pascolo
+frase_a7bd50dd;Ho 1 fratello, punto
+frase_ebc88357;25 gradini
+frase_f5aee2fe;tappa numero 3
+frase_8db588b8;Partiamo alle 5, punto
+frase_baee9adf;4 più 1 fa 5
+frase_b3964808;15 minuti di pausa
+frase_10fd942b;Ho 5 matite nuove, punto
+frase_904e7239;Sono le 3 e 15, punto
+frase_f6d1b391;mancano 2 giorni
+frase_e92f7107;il treno delle 4
+frase_56d88f53;abbiamo 3 gatti
+frase_9f08fc5c;siamo in 5 a tavola
+frase_6a75fe81;pagina 12 virgola riga 3
+frase_58ccad50;ho letto 4 libri
+frase_7a20b39d;La mano ha 5 dita, punto
+frase_f48cf84f;il 5 viene dopo il 4
+frase_8c4a4a46;due volte 2 fa 4
+frase_91dc3da2;ho 3 penne e 2 matite
+frase_90605542;la squadra ha 11 punti
+frase_a7255065;siamo alle 5 di sera
+frase_8d4c3ac5;manca 1 minuto
+lezione_12;Lezione 12. Tasti nuovi: 6, 7, 8, 9, 0.
+frase_ebdc363f;Quota 2800 metri, punto
+frase_801628e5;6 caprioli nel bosco
+frase_e3e1d7d2;7 marmotte al sole
+frase_c8c2ac4b;8 zaini pronti
+frase_21375b2d;9 rifugi in valle
+frase_f8065f3a;il sentiero 609
+frase_116056f0;Siamo a quota 1900, punto
+frase_4b5a2691;10 minuti di salita
+frase_ba93ac1d;Ci sono 60 pecore, punto
+frase_c30afdca;80 gradini di pietra
+frase_3019b958;Lago a quota 970, punto
+frase_468dea9a;6 più 3 fa 9
+frase_5a4dae55;Partenza alle 8, punto
+frase_f31204e5;Sono le 7 in punto, punto
+frase_cb7341b4;ho 9 anni oggi
+frase_7ee26914;Costa 8 euro, punto
+frase_de84de5f;il bus numero 60
+frase_14930a6e;mancano 90 minuti
+frase_bba41d55;ho speso 7 euro
+frase_2e9b6450;Il 9 viene dopo l'8, punto
+frase_3bc1371c;una settimana ha 7 dì
+frase_0af6bda5;il 10 e il 100
+frase_263cac21;siamo nel 2026
+frase_cdbe3a61;Ho 6 quaderni nuovi, punto
+frase_c08b92dd;il 7 e il 9
+frase_04ce2f61;ho 60 figurine
+frase_9158eacf;un salto di 90 metri
+frase_cc6eea50;la pagina 708
+frase_64b73170;sono nato nel 2017
+frase_051a93ce;mancano 8 giorni
+lezione_13;Lezione 13. Tasti nuovi: più, asterisco, uguale, maggiore, minore.
+frase_02b1e467;3 più 2 uguale 5 marmotte
+frase_58945621;5 maggiore 3 e 3 minore 5
+frase_57eab0f7;4 per 2 uguale 8 zaini
+frase_768a7e20;1000 maggiore 900
+frase_4c2d869d;2 più 2 uguale 4 e 3 più 3 uguale 6
+frase_e22aaaa6;Quanto fa 4 per 4, punto interrogativo
+frase_b05838b0;7 minore 8 minore 9
+frase_3eea0841;Allora 3 per 3 uguale 9, punto
+frase_9b30a4e3;Fai la somma due punti 7 più 5
+frase_74b8ca4f;15 uguale 10 più 5
+frase_805407f5;8 minore 9 e 9 minore 10
+frase_9eda97ef;Tutti i numeri minore 0, punto
+frase_236a4ac3;9 minore 10 e 10 maggiore 9
+frase_74ac9920;3 più 4 uguale 7
+frase_1b92916e;6 per 7 uguale 42
+frase_ebe9a3ad;2 per 5 uguale 10
+frase_2943bc68;Quanto fa 8 più 9, punto interrogativo
+frase_ac38310a;Calcola 12 più 8, punto
+frase_da0687aa;Vero o falso due punti 12 maggiore 11
+frase_f438b431;Conta bene due punti 6 per 2
+frase_de0b179b;7 per 3 fa 21, punto
+frase_c4fd096c;20 uguale 20 sempre, punto
+frase_8de571de;Scrivi 3 minore 4, punto
+frase_49cbc9e2;5 più 5 uguale 10
+frase_d72d82b4;Il doppio di 6 è 12, punto
+frase_09188dcb;La metà di 10 è 5, punto
+frase_880f32d7;Scrivi 7 più 2 uguale 9, punto
+frase_ecfacfe4;10 per 10 uguale 100
+frase_020e1de7;1 minore 2 e 2 minore 3
+frase_7210cd6e;somma 9 più 6
+lezione_14;Lezione 14. Tasti nuovi: dollaro, percento, barra.
+frase_39841052;1 barra 2 litro di latte
+frase_8079c4fc;Partenza il 3 barra 8
+frase_5fc03b69;lo zaino da 30, dollaro
+frase_a7946945;2 barra 3 della salita
+frase_fb71fed4;Il 75 percento è salita, punto
+frase_6d42aa49;Sconto del 10, percento
+frase_5dde405a;Il conto è di 45 dollaro, punto
+frase_d322058b;Il 50 percento di 10 è 5, punto
+frase_4b9b9647;Oggi è il 3 barra 4 barra 2026, punto
+frase_3ea22173;metà è il 50, percento
+frase_32b16bb7;uno su due fa 1 barra 2
+frase_adecf4b1;Costa 20 dollaro, punto
+frase_828b2fc9;il 25 percento di 8 è 2
+frase_5118bcaf;Sconto del 30 percento, punto
+frase_26e7b667;scrivi 3 barra 4 e 1 barra 2
+frase_ccd0f15f;Il 10 percento di 100 è 10, punto
+frase_f92c80f2;ho pagato 12, dollaro
+frase_21581506;nato il 5 barra 6 barra 2018
+frase_5fdc6172;il 100 percento è tutto
+frase_0f8e0f1f;Vero al 90 percento, punto
+frase_cdafc610;la data 1 barra 1 barra 2026
+frase_2d9dc002;Prezzo due punti 15 dollaro, punto
+frase_5e47fe7f;mezzo è 1 barra 2
+frase_e636382c;Ho letto 3 barra 4 del libro, punto
+frase_772176f8;il 20 percento di 50 è 10
+frase_4a90c300;la data 7 barra 8 barra 2025
+frase_0558d42b;tre quarti fa 3 barra 4
+frase_a62c1393;uno sconto del 15, percento
+frase_9e60e12f;in cassa ci sono 80, dollaro
+frase_2031a69e;il 5 percento di 100 è 5
+lezione_15;Lezione 15. Tasti nuovi: alt gr, chiocciola.
+frase_b379ac32;Ogni mail ha una chiocciola, punto
+frase_bdc7e3b7;Scrivi chiocciola con Alt Gr, punto
+frase_4211acb3;Per la chiocciola serve Alt Gr, punto
+frase_9ffc1b70;premi Alt Gr e, chiocciola
+frase_89ac7583;Nella mail c'è la chiocciola, punto
+frase_2ab91fb7;una mail con la, chiocciola
+frase_fc98d82e;Cerca la chiocciola sul tasto, punto
+frase_0a233607;Il tasto chiocciola è vicino, punto
+frase_8f941970;la chiocciola sta con la ò
+frase_3beeea71;chiocciola vuol dire presso, punto
+frase_1e4c732d;Manda una mail due punti, chiocciola
+frase_9f0ba8ac;Il mio indirizzo due punti, chiocciola
+frase_657cddba;anna chiocciola posta punto it
+frase_7a8487f2;luca chiocciola scuola punto it
+frase_55560d3b;sara chiocciola casa punto it
+frase_b9ed83b2;marco chiocciola bosco punto it
+frase_600210db;elena chiocciola lago punto it
+frase_49f335f2;guida chiocciola rifugio punto it
+frase_6350411c;mario chiocciola monte punto it
+frase_99a339b8;ugo chiocciola sentiero punto it
+frase_ddfd4c31;posta chiocciola scuola punto it
+frase_9830e368;gioco chiocciola casa punto it
+frase_19d92481;La mia mail ha la chiocciola, punto
+frase_7e8260c2;Due chiocciola non si usano, punto
+frase_25762d1b;silvia chiocciola rifugio punto it
+frase_26d02001;aula chiocciola scuola punto it
+frase_469f93de;nome chiocciola posta punto it
+frase_0815db23;zoe chiocciola montagna punto it
+frase_3e2ef92b;info chiocciola sentiero punto it
+frase_8f26de9f;il mio indirizzo con, chiocciola

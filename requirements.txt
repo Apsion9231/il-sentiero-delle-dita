@@ -1,0 +1,8 @@
+# Versioni esatte, quelle del .venv con cui si costruisce l'exe (pacchetto 1, R20,
+# 21 ottobre 2026). main.py usa `Window.from_display_module()`, deprecato in
+# pygame-ce 2.5.7: una versione piu' nuova potrebbe non averlo piu', e la finestra
+# si aprirebbe piccola senza far cadere niente. Si alzano a mano, provando.
+pygame-ce==2.5.7
+pytest==9.1.1
+pyinstaller==6.21.0
+pyinstaller-hooks-contrib==2026.6

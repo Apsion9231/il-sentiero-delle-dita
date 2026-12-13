@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use or adapt this software, please cite it as below."
+title: "Il sentiero delle dita"
+abstract: >-
+  Learn touch typing: an offline tutor for Windows designed for visually
+  impaired children aged 6-10. Letters, sentences and menus are read aloud, so
+  blind children can use it too, and it works just as well for any child
+  learning to type. High-contrast screens, 15 lessons, ten mountain-themed
+  mini-games. The interface is in Italian.
+type: software
+authors:
+  - family-names: Beretta
+    given-names: Riccardo
+  - family-names: Perego
+    given-names: Silvia
+    affiliation: "Educator (lessons and keys of each lesson)"
+repository-code: "https://github.com/Apsion9231/il-sentiero-delle-dita"
+license:
+  - GPL-3.0-or-later
+  - CC-BY-SA-4.0
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - touch typing
+  - ten-finger typing
+  - accessibility
+  - low vision
+  - visual impairment
+  - blindness
+  - typing tutor
+  - children
+  - education
+  - offline
+  - pygame

@@ -1,0 +1,1247 @@
+{
+ "versione": "1.1",
+ "descrizione": "Geometria mista per Il sentiero delle dita: serigrafia italiana, Invio rettangolare su una fila sola (la 'u con accento' sale nella fila del QWERTY) ma tasto < > accanto alla Z come sulla ISO. Esemplare: ASUS VivoBook 15. Generata da scripts/genera_tastiere.py: non modificare a mano.",
+ "larghezza_totale_u": 15.0,
+ "altezza_totale_u": 5.0,
+ "frazione_lato_su_passo": 0.868,
+ "note_stagger": "Stagger ISO reale: riga 1 offset 1.5u, riga 2 offset 1.75u, riga 3 offset 2.25u (dopo il tasto minore/maggiore).",
+ "modificatori": {
+  "maiusc": "premuto dal mignolo della mano opposta al carattere",
+  "altgr": "premuto dal pollice destro"
+ },
+ "tasti": [
+  {
+   "codice": "backslash",
+   "riga": 0,
+   "x": 0,
+   "larghezza": 1,
+   "base": "\\",
+   "maiusc": "|",
+   "altgr": null,
+   "dito": "mignolo_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": "|",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "\\",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "num_1",
+   "riga": 0,
+   "x": 1,
+   "larghezza": 1,
+   "base": "1",
+   "maiusc": "!",
+   "altgr": null,
+   "dito": "mignolo_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": "!",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "1",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "num_2",
+   "riga": 0,
+   "x": 2,
+   "larghezza": 1,
+   "base": "2",
+   "maiusc": "\"",
+   "altgr": null,
+   "dito": "anulare_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": "\"",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "2",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "num_3",
+   "riga": 0,
+   "x": 3,
+   "larghezza": 1,
+   "base": "3",
+   "maiusc": "£",
+   "altgr": null,
+   "dito": "medio_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": "£",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "3",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "num_4",
+   "riga": 0,
+   "x": 4,
+   "larghezza": 1,
+   "base": "4",
+   "maiusc": "$",
+   "altgr": null,
+   "dito": "indice_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": "$",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "4",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "num_5",
+   "riga": 0,
+   "x": 5,
+   "larghezza": 1,
+   "base": "5",
+   "maiusc": "%",
+   "altgr": null,
+   "dito": "indice_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": "%",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "5",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "num_6",
+   "riga": 0,
+   "x": 6,
+   "larghezza": 1,
+   "base": "6",
+   "maiusc": "&",
+   "altgr": null,
+   "dito": "indice_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": "&",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "6",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "num_7",
+   "riga": 0,
+   "x": 7,
+   "larghezza": 1,
+   "base": "7",
+   "maiusc": "/",
+   "altgr": null,
+   "dito": "indice_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": "/",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "7",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "num_8",
+   "riga": 0,
+   "x": 8,
+   "larghezza": 1,
+   "base": "8",
+   "maiusc": "(",
+   "altgr": null,
+   "dito": "medio_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": "(",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "8",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "num_9",
+   "riga": 0,
+   "x": 9,
+   "larghezza": 1,
+   "base": "9",
+   "maiusc": ")",
+   "altgr": null,
+   "dito": "anulare_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": ")",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "9",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "num_0",
+   "riga": 0,
+   "x": 10,
+   "larghezza": 1,
+   "base": "0",
+   "maiusc": "=",
+   "altgr": null,
+   "dito": "mignolo_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": "=",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "0",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "apostrofo",
+   "riga": 0,
+   "x": 11,
+   "larghezza": 1,
+   "base": "'",
+   "maiusc": "?",
+   "altgr": null,
+   "dito": "mignolo_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": "?",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "'",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "i_grave",
+   "riga": 0,
+   "x": 12,
+   "larghezza": 1,
+   "base": "ì",
+   "maiusc": "^",
+   "altgr": null,
+   "dito": "mignolo_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": "^",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "ì",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "backspace",
+   "riga": 0,
+   "x": 13,
+   "larghezza": 2,
+   "base": null,
+   "maiusc": null,
+   "altgr": null,
+   "dito": "mignolo_dx",
+   "etichetta": "←",
+   "bersagliabile": false,
+   "stile": "speciale",
+   "glifi": []
+  },
+  {
+   "codice": "tab",
+   "riga": 1,
+   "x": 0,
+   "larghezza": 1.5,
+   "base": null,
+   "maiusc": null,
+   "altgr": null,
+   "dito": "mignolo_sx",
+   "etichetta": "TAB",
+   "bersagliabile": false,
+   "stile": "speciale",
+   "glifi": []
+  },
+  {
+   "codice": "lett_q",
+   "riga": 1,
+   "x": 1.5,
+   "larghezza": 1,
+   "base": "q",
+   "maiusc": "Q",
+   "altgr": null,
+   "dito": "mignolo_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "Q",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_w",
+   "riga": 1,
+   "x": 2.5,
+   "larghezza": 1,
+   "base": "w",
+   "maiusc": "W",
+   "altgr": null,
+   "dito": "anulare_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "W",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_e",
+   "riga": 1,
+   "x": 3.5,
+   "larghezza": 1,
+   "base": "e",
+   "maiusc": "E",
+   "altgr": "€",
+   "dito": "medio_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera_altgr",
+   "glifi": [
+    {
+     "testo": "E",
+     "ruolo": "principale"
+    },
+    {
+     "testo": "€",
+     "ruolo": "altgr"
+    }
+   ]
+  },
+  {
+   "codice": "lett_r",
+   "riga": 1,
+   "x": 4.5,
+   "larghezza": 1,
+   "base": "r",
+   "maiusc": "R",
+   "altgr": null,
+   "dito": "indice_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "R",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_t",
+   "riga": 1,
+   "x": 5.5,
+   "larghezza": 1,
+   "base": "t",
+   "maiusc": "T",
+   "altgr": null,
+   "dito": "indice_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "T",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_y",
+   "riga": 1,
+   "x": 6.5,
+   "larghezza": 1,
+   "base": "y",
+   "maiusc": "Y",
+   "altgr": null,
+   "dito": "indice_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "Y",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_u",
+   "riga": 1,
+   "x": 7.5,
+   "larghezza": 1,
+   "base": "u",
+   "maiusc": "U",
+   "altgr": null,
+   "dito": "indice_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "U",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_i",
+   "riga": 1,
+   "x": 8.5,
+   "larghezza": 1,
+   "base": "i",
+   "maiusc": "I",
+   "altgr": null,
+   "dito": "medio_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "I",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_o",
+   "riga": 1,
+   "x": 9.5,
+   "larghezza": 1,
+   "base": "o",
+   "maiusc": "O",
+   "altgr": null,
+   "dito": "anulare_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "O",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_p",
+   "riga": 1,
+   "x": 10.5,
+   "larghezza": 1,
+   "base": "p",
+   "maiusc": "P",
+   "altgr": null,
+   "dito": "mignolo_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "P",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "e_grave",
+   "riga": 1,
+   "x": 11.5,
+   "larghezza": 1,
+   "base": "è",
+   "maiusc": "é",
+   "altgr": "[",
+   "dito": "mignolo_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "tripla",
+   "glifi": [
+    {
+     "testo": "é",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "è",
+     "ruolo": "base"
+    },
+    {
+     "testo": "[",
+     "ruolo": "altgr"
+    }
+   ]
+  },
+  {
+   "codice": "piu",
+   "riga": 1,
+   "x": 12.5,
+   "larghezza": 1,
+   "base": "+",
+   "maiusc": "*",
+   "altgr": "]",
+   "dito": "mignolo_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "tripla",
+   "glifi": [
+    {
+     "testo": "*",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "+",
+     "ruolo": "base"
+    },
+    {
+     "testo": "]",
+     "ruolo": "altgr"
+    }
+   ]
+  },
+  {
+   "codice": "u_grave",
+   "riga": 1,
+   "x": 13.5,
+   "larghezza": 1.5,
+   "base": "ù",
+   "maiusc": "§",
+   "altgr": null,
+   "dito": "mignolo_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": "§",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "ù",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "bloc_maiusc",
+   "riga": 2,
+   "x": 0,
+   "larghezza": 1.75,
+   "base": null,
+   "maiusc": null,
+   "altgr": null,
+   "dito": "mignolo_sx",
+   "etichetta": "BLOC",
+   "bersagliabile": false,
+   "stile": "speciale",
+   "glifi": []
+  },
+  {
+   "codice": "lett_a",
+   "riga": 2,
+   "x": 1.75,
+   "larghezza": 1,
+   "base": "a",
+   "maiusc": "A",
+   "altgr": null,
+   "dito": "mignolo_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "A",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_s",
+   "riga": 2,
+   "x": 2.75,
+   "larghezza": 1,
+   "base": "s",
+   "maiusc": "S",
+   "altgr": null,
+   "dito": "anulare_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "S",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_d",
+   "riga": 2,
+   "x": 3.75,
+   "larghezza": 1,
+   "base": "d",
+   "maiusc": "D",
+   "altgr": null,
+   "dito": "medio_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "D",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_f",
+   "riga": 2,
+   "x": 4.75,
+   "larghezza": 1,
+   "base": "f",
+   "maiusc": "F",
+   "altgr": null,
+   "dito": "indice_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "F",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_g",
+   "riga": 2,
+   "x": 5.75,
+   "larghezza": 1,
+   "base": "g",
+   "maiusc": "G",
+   "altgr": null,
+   "dito": "indice_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "G",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_h",
+   "riga": 2,
+   "x": 6.75,
+   "larghezza": 1,
+   "base": "h",
+   "maiusc": "H",
+   "altgr": null,
+   "dito": "indice_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "H",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_j",
+   "riga": 2,
+   "x": 7.75,
+   "larghezza": 1,
+   "base": "j",
+   "maiusc": "J",
+   "altgr": null,
+   "dito": "indice_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "J",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_k",
+   "riga": 2,
+   "x": 8.75,
+   "larghezza": 1,
+   "base": "k",
+   "maiusc": "K",
+   "altgr": null,
+   "dito": "medio_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "K",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_l",
+   "riga": 2,
+   "x": 9.75,
+   "larghezza": 1,
+   "base": "l",
+   "maiusc": "L",
+   "altgr": null,
+   "dito": "anulare_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "L",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "o_grave",
+   "riga": 2,
+   "x": 10.75,
+   "larghezza": 1,
+   "base": "ò",
+   "maiusc": "ç",
+   "altgr": "@",
+   "dito": "mignolo_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "tripla",
+   "glifi": [
+    {
+     "testo": "ç",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "ò",
+     "ruolo": "base"
+    },
+    {
+     "testo": "@",
+     "ruolo": "altgr"
+    }
+   ]
+  },
+  {
+   "codice": "a_grave",
+   "riga": 2,
+   "x": 11.75,
+   "larghezza": 1,
+   "base": "à",
+   "maiusc": "°",
+   "altgr": "#",
+   "dito": "mignolo_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "tripla",
+   "glifi": [
+    {
+     "testo": "°",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "à",
+     "ruolo": "base"
+    },
+    {
+     "testo": "#",
+     "ruolo": "altgr"
+    }
+   ]
+  },
+  {
+   "codice": "invio",
+   "riga": 2,
+   "x": 12.75,
+   "larghezza": 2.25,
+   "base": null,
+   "maiusc": null,
+   "altgr": null,
+   "dito": "mignolo_dx",
+   "etichetta": "INVIO",
+   "bersagliabile": false,
+   "stile": "speciale",
+   "glifi": []
+  },
+  {
+   "codice": "maiusc_sx",
+   "riga": 3,
+   "x": 0,
+   "larghezza": 1.25,
+   "base": null,
+   "maiusc": null,
+   "altgr": null,
+   "dito": "mignolo_sx",
+   "etichetta": "MAIUSC",
+   "bersagliabile": false,
+   "stile": "speciale",
+   "glifi": []
+  },
+  {
+   "codice": "minore",
+   "riga": 3,
+   "x": 1.25,
+   "larghezza": 1,
+   "base": "<",
+   "maiusc": ">",
+   "altgr": null,
+   "dito": "mignolo_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": ">",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "<",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "lett_z",
+   "riga": 3,
+   "x": 2.25,
+   "larghezza": 1,
+   "base": "z",
+   "maiusc": "Z",
+   "altgr": null,
+   "dito": "mignolo_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "Z",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_x",
+   "riga": 3,
+   "x": 3.25,
+   "larghezza": 1,
+   "base": "x",
+   "maiusc": "X",
+   "altgr": null,
+   "dito": "anulare_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "X",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_c",
+   "riga": 3,
+   "x": 4.25,
+   "larghezza": 1,
+   "base": "c",
+   "maiusc": "C",
+   "altgr": null,
+   "dito": "medio_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "C",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_v",
+   "riga": 3,
+   "x": 5.25,
+   "larghezza": 1,
+   "base": "v",
+   "maiusc": "V",
+   "altgr": null,
+   "dito": "indice_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "V",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_b",
+   "riga": 3,
+   "x": 6.25,
+   "larghezza": 1,
+   "base": "b",
+   "maiusc": "B",
+   "altgr": null,
+   "dito": "indice_sx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "B",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_n",
+   "riga": 3,
+   "x": 7.25,
+   "larghezza": 1,
+   "base": "n",
+   "maiusc": "N",
+   "altgr": null,
+   "dito": "indice_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "N",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "lett_m",
+   "riga": 3,
+   "x": 8.25,
+   "larghezza": 1,
+   "base": "m",
+   "maiusc": "M",
+   "altgr": null,
+   "dito": "indice_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "lettera",
+   "glifi": [
+    {
+     "testo": "M",
+     "ruolo": "principale"
+    }
+   ]
+  },
+  {
+   "codice": "virgola",
+   "riga": 3,
+   "x": 9.25,
+   "larghezza": 1,
+   "base": ",",
+   "maiusc": ";",
+   "altgr": null,
+   "dito": "medio_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": ";",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": ",",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "punto",
+   "riga": 3,
+   "x": 10.25,
+   "larghezza": 1,
+   "base": ".",
+   "maiusc": ":",
+   "altgr": null,
+   "dito": "anulare_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": ":",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": ".",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "trattino",
+   "riga": 3,
+   "x": 11.25,
+   "larghezza": 1,
+   "base": "-",
+   "maiusc": "_",
+   "altgr": null,
+   "dito": "mignolo_dx",
+   "etichetta": null,
+   "bersagliabile": true,
+   "stile": "doppia",
+   "glifi": [
+    {
+     "testo": "_",
+     "ruolo": "maiusc"
+    },
+    {
+     "testo": "-",
+     "ruolo": "base"
+    }
+   ]
+  },
+  {
+   "codice": "maiusc_dx",
+   "riga": 3,
+   "x": 12.25,
+   "larghezza": 2.75,
+   "base": null,
+   "maiusc": null,
+   "altgr": null,
+   "dito": "mignolo_dx",
+   "etichetta": "MAIUSC",
+   "bersagliabile": false,
+   "stile": "speciale",
+   "glifi": []
+  },
+  {
+   "codice": "ctrl_sx",
+   "riga": 4,
+   "x": 0,
+   "larghezza": 1.25,
+   "base": null,
+   "maiusc": null,
+   "altgr": null,
+   "dito": "mignolo_sx",
+   "etichetta": "CTRL",
+   "bersagliabile": false,
+   "stile": "speciale",
+   "glifi": []
+  },
+  {
+   "codice": "win_sx",
+   "riga": 4,
+   "x": 1.25,
+   "larghezza": 1.25,
+   "base": null,
+   "maiusc": null,
+   "altgr": null,
+   "dito": null,
+   "etichetta": null,
+   "bersagliabile": false,
+   "stile": "speciale",
+   "glifi": []
+  },
+  {
+   "codice": "alt",
+   "riga": 4,
+   "x": 2.5,
+   "larghezza": 1.25,
+   "base": null,
+   "maiusc": null,
+   "altgr": null,
+   "dito": "pollice_sx",
+   "etichetta": "ALT",
+   "bersagliabile": false,
+   "stile": "speciale",
+   "glifi": []
+  },
+  {
+   "codice": "spazio",
+   "riga": 4,
+   "x": 3.75,
+   "larghezza": 6.25,
+   "base": " ",
+   "maiusc": null,
+   "altgr": null,
+   "dito": "pollice_dx",
+   "etichetta": "SPAZIO",
+   "bersagliabile": true,
+   "stile": "speciale",
+   "glifi": []
+  },
+  {
+   "codice": "altgr",
+   "riga": 4,
+   "x": 10,
+   "larghezza": 1.25,
+   "base": null,
+   "maiusc": null,
+   "altgr": null,
+   "dito": "pollice_dx",
+   "etichetta": "ALT GR",
+   "bersagliabile": false,
+   "stile": "speciale",
+   "glifi": []
+  },
+  {
+   "codice": "win_dx",
+   "riga": 4,
+   "x": 11.25,
+   "larghezza": 1.25,
+   "base": null,
+   "maiusc": null,
+   "altgr": null,
+   "dito": null,
+   "etichetta": null,
+   "bersagliabile": false,
+   "stile": "speciale",
+   "glifi": []
+  },
+  {
+   "codice": "menu",
+   "riga": 4,
+   "x": 12.5,
+   "larghezza": 1.25,
+   "base": null,
+   "maiusc": null,
+   "altgr": null,
+   "dito": null,
+   "etichetta": null,
+   "bersagliabile": false,
+   "stile": "speciale",
+   "glifi": []
+  },
+  {
+   "codice": "ctrl_dx",
+   "riga": 4,
+   "x": 13.75,
+   "larghezza": 1.25,
+   "base": null,
+   "maiusc": null,
+   "altgr": null,
+   "dito": "mignolo_dx",
+   "etichetta": "CTRL",
+   "bersagliabile": false,
+   "stile": "speciale",
+   "glifi": []
+  }
+ ],
+ "serigrafia": {
+  "lettera": "UN SOLO glifo, la maiuscola, centrato nel tasto. NON disegnare la minuscola.",
+  "lettera_altgr": "maiuscola centrata + glifo altgr piccolo in basso a destra",
+  "doppia": "maiusc in alto a sinistra, base in basso a sinistra",
+  "tripla": "maiusc in alto a sinistra, base in basso a sinistra, altgr in basso a destra",
+  "speciale": "solo il campo etichetta, centrato",
+  "corpi_relativi": {
+   "principale": 1.0,
+   "base": 1.0,
+   "maiusc": 0.83,
+   "altgr": 0.74
+  }
+ },
+ "invio": {
+  "bersaglio": "invio",
+  "insieme": []
+ }
+}

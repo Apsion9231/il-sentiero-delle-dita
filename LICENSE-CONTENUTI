@@ -1,0 +1,64 @@
+Il sentiero delle dita — licenza dei contenuti
+==============================================
+
+Copyright (c) 2026 Riccardo Beretta e Silvia Perego
+
+I contenuti di questo progetto sono distribuiti con la licenza
+Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale
+(CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/deed.it
+Il testo completo e' in licenses/CC-BY-SA-4.0.txt.
+
+Il codice del programma ha una licenza diversa, la GNU GPL versione 3 o
+successiva: vedi il file LICENSE.
+
+A cosa si applica
+-----------------
+
+- le illustrazioni: assets/grafica/
+- le clip vocali: assets/audio/voce/
+- gli effetti sonori di assets/audio/, tranne i quattro elencati sotto
+- le lezioni e i testi: dati/lezioni.json (le 15 lezioni, i tasti di ognuna e
+  le frasi) e dati/parole.json
+
+Le 15 lezioni e i tasti che ognuna insegna sono di Silvia Perego (educatrice);
+le frasi, le illustrazioni e le clip vocali di Riccardo Beretta.
+
+Cosa non e' coperto
+-------------------
+
+- i font in assets/fonts/: ognuno ha la sua licenza (SIL Open Font License 1.1
+  per Liberation Sans, Creative Commons Attribution 4.0 per Luciole, licenza
+  Bitstream Vera per DejaVu Sans), il cui testo sta accanto ai file;
+- quattro effetti sonori ricavati da registrazioni scaricate da librerie
+  gratuite: assets/audio/avvio_montagna.wav, assets/audio/corretto.wav,
+  assets/audio/errore.wav, assets/audio/gioco_luna_piena.wav, e i loro sorgenti
+  in "sorgenti/suoni/".
+
+La voce
+-------
+
+Le clip vocali sono state generate una volta sola, prima di costruire il
+programma, con la sintesi vocale di Google Gemini (modello Gemini 3.8 Flash TTS,
+voce "Fola"), a partire dai testi del progetto. I Termini aggiuntivi dell'API
+Gemini dicono che Google non rivendica la proprieta' dei contenuti generati.
+Il programma non contiene nessun motore di sintesi vocale. Dettagli in
+THIRD_PARTY_NOTICES.md.
+
+Come citare
+-----------
+
+    "Il sentiero delle dita" di Riccardo Beretta e Silvia Perego,
+    CC BY-SA 4.0, https://github.com/Apsion9231/il-sentiero-delle-dita
+
+In breve (il testo che fa fede e' quello della licenza): chiunque puo' usare,
+copiare, modificare e ridistribuire questi contenuti, anche per scopi
+commerciali, a patto di citare gli autori e di distribuire le versioni
+modificate con la stessa licenza.
+
+---
+
+English summary: the content of "Il sentiero delle dita" (illustrations, voice
+clips, lessons and sentences) is licensed under CC BY-SA 4.0, by Riccardo
+Beretta and Silvia Perego. The program code is licensed under the GNU GPL v3 or
+later (see LICENSE). Fonts and four downloaded sound effects are excluded, as
+listed above.
