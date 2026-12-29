@@ -4,7 +4,7 @@
 
 # Il sentiero delle dita
 
-**Learn to type with all ten fingers: a typing tutor for visually impaired children aged 6–10.**
+**Learn to type with all ten fingers: a typing tutor for visually impaired children aged 8 and up.**
 Every letter, sentence and button is read aloud. It works offline and needs no installation.
 
 [![Download for Windows](https://img.shields.io/badge/Download-Windows-0a66c2?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
@@ -33,7 +33,7 @@ Every letter, sentence and button is read aloud. It works offline and needs no i
 ## About
 
 *Il sentiero delle dita* ("the finger trail") is a free program for learning **touch typing**,
-designed together with a special-needs educator for **visually impaired** children aged 6 to 10.
+designed together with a special-needs educator for **visually impaired** children aged 8 and up, from the third year of primary school.
 
 - **Everything is read aloud**: letters, sentences, menus and buttons. Blind children can use
   it too, and it works just as well for any child learning to type.
