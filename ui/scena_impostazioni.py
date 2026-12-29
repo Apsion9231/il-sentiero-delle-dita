@@ -2,7 +2,8 @@
 
 Fino alla Fase 2 il pulsante "Impostazioni" della home apriva direttamente
 l'elenco delle palette. Ora apre questa schermata, che e' un hub a TESSERE
-QUADRATE: oggi SEI (Colori, Carattere, Tastiera, Sonoro, Schermo, Giochi), e da
+QUADRATE: oggi SEI (Colori, Carattere, Tastiera, Sonoro, Schermo, Giochi), piu'
+"Icona sul desktop" nella sola versione dello Store (core/collegamento.py), e da
 quando sono piu' di `PaginaMixin.PER_PAGINA` si sfogliano a pagine, tre per
 volta, con le frecce ai lati -- lo stesso impianto di "Profili salvati", tenuto
 in comune in `ui/paginazione.py`. Aggiungerne una costa una riga in `_VOCI`,
@@ -12,7 +13,8 @@ Ogni tessera porta un CAMPIONCINO di cosa c'e' dentro: per Colori la ruota dei
 colori ricalcata (`assets/grafica/colori.svg`), per Tastiera una tastiera
 ricalcata (`assets/grafica/tastiera.svg`), per Schermo un monitor ricalcato
 (`assets/grafica/schermo.svg`), per Giochi la montagna con la bandiera che
-chiude il sentiero di "Scegli il gioco", per Carattere una "Aa" nel font in uso,
+chiude il sentiero di "Scegli il gioco", per l'icona la marmotta che si vedra'
+sul desktop, per Carattere una "Aa" nel font in uso,
 per Sonoro una croma disegnata con le primitive di pygame. Cosi' l'educatrice
 riconosce la tessera senza doverci entrare -- che e' esattamente il motivo per
 cui le tessere della home sono illustrate.
@@ -42,7 +44,8 @@ from __future__ import annotations
 import pygame
 
 import config
-from ui import grafica, tema, widget
+from core import collegamento
+from ui import avatar, grafica, tema, widget
 from ui.menu import MenuMouseMixin
 from ui.paginazione import PaginaMixin
 from ui.scena import Scena
@@ -122,6 +125,8 @@ _VOCI = (
     ("schermo", "Schermo", "schermo"),
     ("giochi", "Giochi", "giochi"),
 )
+# In fondo alle altre, e solo dove si puo' fare davvero (core/collegamento.py).
+_VOCE_ICONA = ("icona", "Icona sul desktop", "icona_sul_desktop")
 
 
 class ScenaImpostazioni(PaginaMixin, MenuMouseMixin, Scena):
@@ -134,15 +139,16 @@ class ScenaImpostazioni(PaginaMixin, MenuMouseMixin, Scena):
         self.selezione = 0
         self.pagina = 0
         self.voci: list[tuple[str, object]] = []
+        self._tessere = _VOCI + ((_VOCE_ICONA,) if collegamento.disponibile() else ())
         self._costruisci_voci()
         # Un memo per campione illustrato: chiave (lato, colori) -> superficie.
         self._disegni: dict[str, tuple[tuple, pygame.Surface]] = {}
 
     def _totale(self) -> int:
-        return len(_VOCI)
+        return len(self._tessere)
 
     def _costruisci_voci(self) -> None:
-        self.voci = self._con_frecce([("voce", v) for v in self._fetta(list(_VOCI))])
+        self.voci = self._con_frecce([("voce", v) for v in self._fetta(list(self._tessere))])
         if self.selezione >= len(self.voci):
             self.selezione = max(0, len(self.voci) - 1)
 
@@ -201,6 +207,10 @@ class ScenaImpostazioni(PaginaMixin, MenuMouseMixin, Scena):
             from ui.scena_giochi import ScenaGiochi
 
             self.app.push(ScenaGiochi(self.app))
+        elif tipo == "icona":
+            from ui.scena_icona import ScenaIcona
+
+            self.app.push(ScenaIcona(self.app))
 
     # --- layout condiviso (disegno + mouse) ----------------------------------
     def _zone(self, size):
@@ -247,14 +257,18 @@ class ScenaImpostazioni(PaginaMixin, MenuMouseMixin, Scena):
         # Rettangolo, non quadrato: la ruota e la "Aa" sono 1:1 e la limita
         # l'altezza (quindi restano della misura di sempre), la tastiera e' larga
         # il doppio della propria altezza e si prende la larghezza in piu'.
+        righe, font = self.etichetta(rect, nome)
+        una = len(righe) == 1
         campione = pygame.Rect(
             0, 0,
             int(rect.width * config.FRAZIONE_CAMPIONE_LARGO_IMPOSTAZIONI),
-            int(rect.height * config.FRAZIONE_CAMPIONE_IMPOSTAZIONI),
+            int(rect.height * (config.FRAZIONE_CAMPIONE_IMPOSTAZIONI if una else
+                               config.FRAZIONE_CAMPIONE_DUE_RIGHE_IMPOSTAZIONI)),
         )
         campione.center = (
             rect.centerx,
-            rect.top + int(rect.height * config.CENTRO_CAMPIONE_IMPOSTAZIONI),
+            rect.top + int(rect.height * (config.CENTRO_CAMPIONE_IMPOSTAZIONI if una else
+                                          config.CENTRO_CAMPIONE_DUE_RIGHE_IMPOSTAZIONI)),
         )
         if tipo == "carattere":
             self._campione_carattere(superficie, campione)
@@ -266,11 +280,29 @@ class ScenaImpostazioni(PaginaMixin, MenuMouseMixin, Scena):
         pygame.draw.rect(superficie, tema.COLORE_PRIMARIO, rect, width=3, border_radius=12)
         if selezionato:
             widget.disegna_focus(superficie, rect, raggio=14)
-        widget.disegna_testo_centrato(
-            superficie, nome, self.app.font_corpo, tema.COLORE_PRIMARIO,
-            (rect.centerx,
-             rect.bottom - int(rect.height * config.CENTRO_Y_ETICHETTA_IMPOSTAZIONI)),
+        centro = config.CENTRO_Y_ETICHETTA_IMPOSTAZIONI if una else \
+            config.CENTRO_ETICHETTA_DUE_RIGHE_IMPOSTAZIONI
+        passo = int(font.get_height() * tema.INTERLINEA)
+        widget.disegna_paragrafo(
+            superficie, righe, font, tema.COLORE_PRIMARIO, rect.centerx,
+            rect.bottom - int(rect.height * centro) - passo * (len(righe) - 1) // 2,
         )
+
+    def etichetta(self, rect: pygame.Rect, nome: str) -> tuple[list[str], pygame.font.Font]:
+        """Le righe del nome e il loro corpo: quello di scena se il nome ci sta, piu'
+        piccolo se no ("Icona sul desktop"), su due righe se su una scenderebbe
+        sotto il corpo piccolo dell'app."""
+        larghezza = int(rect.width * config.FRAZIONE_LARGHEZZA_ETICHETTA_TESSERA)
+        corpo = self.app.font_corpo
+        if corpo.size(nome)[0] <= larghezza:
+            return [nome], corpo
+        fascia = pygame.Rect(0, 0, larghezza, corpo.get_height())
+        font = widget.font_nel_riquadro(fascia, nome, frazione=1.0)
+        if font.get_height() >= self.app.font_piccolo.get_height():
+            return [nome], font
+        fascia.height = int(rect.height * config.ALTEZZA_ETICHETTA_DUE_RIGHE_IMPOSTAZIONI)
+        font = widget.font_nel_riquadro_avvolto(fascia, nome, frazione=1.0)
+        return widget.avvolgi(nome, font, larghezza), font
 
     def _prepara_disegno(self, tipo: str, larghezza: int, altezza: int) -> pygame.Surface:
         """Ritaglia e scala un campione illustrato (una volta per misura e colori).
@@ -302,6 +334,9 @@ class ScenaImpostazioni(PaginaMixin, MenuMouseMixin, Scena):
             from ui.scena_scelta_gioco import scenografia
 
             pezzo = scenografia("vetta")
+        elif tipo == "icona":
+            # La marmotta dell'icona vera, dagli avatar: cosi' segue le palette.
+            return avatar.superficie_avatar("marmotta", min(larghezza, altezza))
         elif tipo == "schermo":
             pezzo = grafica.foglio(
                 "schermo.svg", _RUOLI_SCHERMO, P, _RITAGLI_SCHERMO,

@@ -19,6 +19,7 @@ schermo;Schermo
 schermo_intero;Schermo intero
 finestra;Finestra
 giochi;Giochi
+icona_sul_desktop;Icona sul desktop
 gioco_acceso;Acceso
 gioco_spento;Spento
 prosegui;Prosegui
@@ -166,6 +167,10 @@ gioco_elena;Pulisci il bosco
 gioco_parete;Il piccolo arrampicatore
 gioco_silvia;Lo zaino della guida
 resta_un_gioco;Deve restare almeno un gioco
+icona_domanda;Vuoi l'icona sul desktop? Così apri il programma con un doppio clic.
+icona_creata;Fatto! L'icona è sul desktop.
+icona_gia_presente;C'è già! L'icona è sul desktop.
+icona_non_riuscita;Non ha funzionato. Puoi riprovare dalle Impostazioni.
 dita_fila_base;Appoggia gli indici sulla effe e sulla gei: hanno un trattino in rilievo, lo senti con il dito. Le altre dita stanno accanto, una per tasto.
 dita_pollici;I pollici riposano sulla BARRA SPAZIATRICE. Da qui le dita partono, e qui tornano.
 marmotte_pronti;Digita la lettera che vedi sopra la marmotta. Per cominciare premi la BARRA SPAZIATRICE.

@@ -72,6 +72,12 @@ SCHERMO_INTERO_DEFAULT = False
 # Che ne resti acceso almeno uno lo garantisce la schermata, e se il file li
 # spegne tutti la scelta li mostra tutti (ui/scena_scelta_gioco.py::posti).
 GIOCHI_SPENTI_DEFAULT: tuple[str, ...] = ()
+# Se la domanda "Vuoi l'icona sul desktop?" ha gia' avuto una risposta, qualunque sia
+# (15 dicembre 2026, solo versione dello Store: core/collegamento.py). Si ricorda la
+# DOMANDA e non l'icona: che l'icona ci sia lo si guarda sul desktop, e chi ha detto
+# no non deve sentirselo chiedere a ogni apertura. Nei file di prima la chiave manca,
+# quindi chi aggiorna la versione 1.0 la domanda la vede, una volta.
+ICONA_CHIESTA_DEFAULT = False
 _NOME_FILE = "impostazioni.json"
 
 
@@ -130,6 +136,7 @@ class Impostazioni:
     voce_attiva: bool = VOCE_ATTIVA_DEFAULT
     schermo_intero: bool = SCHERMO_INTERO_DEFAULT
     giochi_spenti: list[str] = field(default_factory=lambda: list(GIOCHI_SPENTI_DEFAULT))
+    icona_chiesta: bool = ICONA_CHIESTA_DEFAULT
 
     def a_dict(self) -> dict:
         return {
@@ -141,6 +148,7 @@ class Impostazioni:
             "voce_attiva": self.voce_attiva,
             "schermo_intero": self.schermo_intero,
             "giochi_spenti": list(self.giochi_spenti),
+            "icona_chiesta": self.icona_chiesta,
         }
 
     @classmethod
@@ -166,6 +174,7 @@ class Impostazioni:
             schermo_intero=_interruttore(d.get("schermo_intero"),
                                          SCHERMO_INTERO_DEFAULT),
             giochi_spenti=_chiavi_giochi(d.get("giochi_spenti")),
+            icona_chiesta=_interruttore(d.get("icona_chiesta"), ICONA_CHIESTA_DEFAULT),
         )
 
 

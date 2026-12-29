@@ -38,6 +38,7 @@ metriche tipografiche parametriche. Nessun valore di gioco va hardcoded altrove.
 # Schermata Tastiera (Impostazioni -> Tastiera, Fase 3)
 # Finestra e schermo (Impostazioni -> Schermo, Fase 3)
 # Schermata Giochi (Impostazioni -> Giochi, ui/scena_giochi.py)
+# Icona sul desktop (ui/scena_icona.py)
 # Schermata Record giochi (ui/scena_record.py)
 # Schermata "Scegli il gioco" (ui/scena_scelta_gioco.py)
 # Schermata Percorso, hub della lezione (Fase 3)
@@ -544,6 +545,13 @@ FRAZIONE_CAMPIONE_IMPOSTAZIONI = 0.54   # ALTEZZA del campione / lato della tess
 FRAZIONE_CAMPIONE_LARGO_IMPOSTAZIONI = 0.84   # e la sua larghezza
 CENTRO_CAMPIONE_IMPOSTAZIONI = 0.40     # y del centro del campione nella tessera
 CENTRO_Y_ETICHETTA_IMPOSTAZIONI = 0.13  # distanza dell'etichetta dal fondo
+# "Icona sul desktop" a 4:3: su una riga scenderebbe sotto il corpo piccolo
+# dell'app (28 px su 34 a 1024x768), quindi va su due righe e il disegno si fa
+# un po' piu' piccolo e piu' in alto. A 16:9 resta su una riga, come le altre.
+FRAZIONE_CAMPIONE_DUE_RIGHE_IMPOSTAZIONI = 0.42
+CENTRO_CAMPIONE_DUE_RIGHE_IMPOSTAZIONI = 0.28
+ALTEZZA_ETICHETTA_DUE_RIGHE_IMPOSTAZIONI = 0.42
+CENTRO_ETICHETTA_DUE_RIGHE_IMPOSTAZIONI = 0.275  # distanza dal fondo, come sopra
 # Il pannello chiaro ADERISCE al disegno invece di essere sempre quadrato: la
 # ruota e' quadrata e non cambia, la tastiera e' larga il doppio della propria
 # altezza e senza questo si portava dietro due fasce vuote sopra e sotto.
@@ -666,6 +674,26 @@ FRAZIONE_ALTEZZA_TITOLO_GIOCHI = 0.12   # fascia del titolo (fino a due righe)
 FRAZIONE_ALTEZZA_STATO_GIOCHI = 0.06    # riga "Acceso" / "Spento"
 CENTRO_Y_AVVISO_GIOCHI = 0.84           # "Deve restare almeno un gioco"
 TESTO_AVVISO_GIOCHI = "Deve restare almeno un gioco"
+
+# --- Icona sul desktop (ui/scena_icona.py) ------------------------------------
+# La domanda alla prima apertura e le sue risposte, solo nella versione dello Store
+# (core/collegamento.py, 15 dicembre 2026). Per ogni pagina: lo slug della clip, il
+# titolo e le righe sotto. La clip dice titolo e righe di fila, composti da
+# scripts/genera_manifesto_voci.py: voce e scritta non possono divergere.
+ICONA_PAGINE = {
+    "domanda": ("icona_domanda", "Vuoi l'icona sul desktop?",
+                ("Così apri il programma", "con un doppio clic.")),
+    "creato": ("icona_creata", "Fatto!", ("L'icona è sul desktop.",)),
+    "gia_presente": ("icona_gia_presente", "C'è già!", ("L'icona è sul desktop.",)),
+    "non_riuscito": ("icona_non_riuscita", "Non ha funzionato.",
+                     ("Puoi riprovare", "dalle Impostazioni.")),
+}
+CENTRO_Y_TITOLO_ICONA = 0.22
+LARGHEZZA_TITOLO_ICONA = 0.90      # il titolo si misura: a 1280x720 non deve sbordare
+CENTRO_Y_RIGHE_ICONA = 0.40
+CENTRO_Y_PULSANTI_ICONA = 0.725
+PULSANTE_ICONA = (0.30, 0.13)      # (larghezza, altezza): quelli di "Vuoi uscire?"
+GAP_PULSANTI_ICONA = 0.06
 
 # --- Schermata Record giochi (ui/scena_record.py) -----------------------------
 # Una riga per gioco, TOTALE_GIOCHI righe, tutte in una schermata sola: niente

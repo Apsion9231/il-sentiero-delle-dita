@@ -97,19 +97,55 @@ def cartella_profili() -> Path:
     return cartella
 
 
-def cartella_desktop() -> Path:
-    """Desktop dell'utente per l'export CSV (FASE-2 §8). Fallback: home.
+def _desktop_secondo_windows() -> Path | None:
+    """Il Desktop come lo conosce Windows, o None se non lo sa dire.
 
-    Non crea nulla: se il Desktop non esiste (o override di test), ripiega sulla
-    cartella dati app, sempre scrivibile.
+    Va CHIESTO e non composto: quando OneDrive fa la copia di sicurezza del
+    desktop, quello che si vede sta in `C:\\Users\\...\\OneDrive\\Desktop`, mentre
+    `C:\\Users\\...\\Desktop` puo' esistere ancora, vuoto e invisibile.
+    """
+    if os.name != "nt":
+        return None
+    import ctypes
+    import uuid
+
+    cartella_desktop_id = uuid.UUID("B4BFCC3A-DB2C-424C-B029-7FE99A87C641").bytes_le
+    testo = ctypes.c_wchar_p()
+    try:
+        ctypes.OleDLL("shell32").SHGetKnownFolderPath(
+            cartella_desktop_id, 0, None, ctypes.byref(testo))
+        return Path(testo.value) if testo.value else None
+    except (AttributeError, OSError):
+        return None
+    finally:
+        libera = ctypes.WinDLL("ole32").CoTaskMemFree
+        libera.argtypes, libera.restype = [ctypes.c_wchar_p], None
+        libera(testo)
+
+
+def desktop_vero() -> Path | None:
+    """La cartella del Desktop che l'utente VEDE, o None se non si trova.
+
+    Con l'override dei test risponde la cartella finta: cosi' nessun test puo'
+    mettere qualcosa sul desktop di chi lo lancia.
     """
     override = os.environ.get("SENTIERO_DATI")
     if override:
         return Path(override)
-    profilo_utente = os.environ.get("USERPROFILE")
-    base = Path(profilo_utente) if profilo_utente else Path.home()
-    desktop = base / "Desktop"
-    return desktop if desktop.is_dir() else cartella_dati_app()
+    desktop = _desktop_secondo_windows()
+    if desktop is None:
+        profilo_utente = os.environ.get("USERPROFILE")
+        desktop = (Path(profilo_utente) if profilo_utente else Path.home()) / "Desktop"
+    return desktop if desktop.is_dir() else None
+
+
+def cartella_desktop() -> Path:
+    """Desktop dell'utente per l'export CSV (FASE-2 §8), oggi in `archivio/`.
+
+    Se il Desktop non si trova ripiega sulla cartella dati app, sempre
+    scrivibile. Chi mette sul desktop qualcosa da VEDERE usa `desktop_vero`.
+    """
+    return desktop_vero() or cartella_dati_app()
 
 
 def scrivi_atomico(percorso: Path, testo: str) -> Path | None:

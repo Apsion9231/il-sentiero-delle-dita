@@ -82,6 +82,8 @@ ETICHETTE = {
     # `gioco_*` qui sotto), all'Invio si sente lo stato nuovo. L'avviso per
     # l'ultimo gioco acceso e' piu' giu', letto da config come la scritta.
     "giochi": "Giochi",
+    # La settima tessera, solo nella versione dello Store (15 dicembre 2026).
+    "icona_sul_desktop": "Icona sul desktop",
     "gioco_acceso": "Acceso",
     "gioco_spento": "Spento",
     "prosegui": "Prosegui",
@@ -291,6 +293,10 @@ def main() -> None:
     # Impostazioni -> Giochi: l'avviso quando si prova a spegnere l'ultimo
     # gioco acceso. Lo stesso testo della scritta a schermo.
     righe.append(("resta_un_gioco", config.TESTO_AVVISO_GIOCHI))
+    # L'icona sul desktop (ui/scena_icona.py, 15 dicembre 2026): una clip per
+    # pagina, titolo e righe di fila, gli stessi della schermata.
+    righe += [(slug, " ".join((titolo,) + testo))
+              for slug, titolo, testo in config.ICONA_PAGINE.values()]
 
     # La pagina "Dove mettere le dita" delle Istruzioni della lezione 1 (E15,
     # 24 ottobre 2026): una clip per passo, testo letto da config come la scena.

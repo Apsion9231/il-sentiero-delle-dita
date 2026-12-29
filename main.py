@@ -121,11 +121,33 @@ class App:
         from ui.scena_profili import ScenaProfili
 
         self.push(ScenaProfili(self))
+        self._offri_icona()
         # Protetta: finche' i campanacci suonano, il focus non parla sopra. Il
         # puntatore all'apertura si trova gia' da qualche parte e SDL manda
         # subito un MOUSEMOTION per la sua posizione: senza questo, una tessera
         # a caso veniva letta a voce tagliando titolo e musichetta.
         self.suoni.riproduci("avvio", protetta=True)
+
+    def _offri_icona(self) -> None:
+        """Alla prima apertura della versione dello Store chiede se mettere l'icona
+        sul desktop, sopra la home gia' pronta. Una volta sola, e mai se c'e' gia'
+        (core/collegamento.py)."""
+        from core import collegamento
+
+        if (self.impostazioni.icona_chiesta or not collegamento.disponibile()
+                or collegamento.presente()):
+            return
+        from ui.scena_icona import ScenaIcona
+
+        self.push(ScenaIcona(self))
+
+    def segna_icona_chiesta(self) -> None:
+        """La domanda sull'icona ha avuto una risposta: non si ripete piu'."""
+        from core import impostazioni
+
+        if not self.impostazioni.icona_chiesta:
+            self.impostazioni.icona_chiesta = True
+            impostazioni.salva(self.impostazioni)
 
     # --- finestra (Impostazioni -> Schermo) ----------------------------------
     @staticmethod
