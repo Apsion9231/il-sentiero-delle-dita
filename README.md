@@ -4,6 +4,8 @@
 
 # Il sentiero delle dita
 
+[Leggi questa pagina in italiano](README.it.md) · [Visit the program website (in Italian)](https://www.ilsentierodelledita.it/)
+
 **Learn to type with all ten fingers: a typing tutor for visually impaired children aged 8 and up.**
 Every letter, sentence and button is read aloud. It works offline and needs no installation.
 
